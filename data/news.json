@@ -1,5 +1,243 @@
 [
   {
+    "id": "2026-12-01-punta-del-este-inicia-la-temporada-de-cr",
+    "slug": "punta-del-este-inicia-la-temporada-de-cruceros-con-ocupacion-total-y-50-escalas",
+    "titulo": "Punta del Este inicia la temporada de cruceros con ocupación total y 50 escalas confirmadas",
+    "bajada": "El puerto de Punta del Este arranca la temporada estival al máximo de su capacidad y prevé recibir a 50.000 cruceristas en 50 escalas programadas.",
+    "categoria": "cruceros",
+    "etiquetas": [
+      "Punta del Este",
+      "Uruguay",
+      "Cruceros",
+      "Maldonado",
+      "Verano 2027"
+    ],
+    "destino": "Punta del Este, Uruguay",
+    "fecha": "2026-12-01T00:39:03.262Z",
+    "puntosClave": [
+      "El puerto de Punta del Este comenzó la temporada estival con sus amarraderos a plena capacidad de ocupación.",
+      "Se confirmaron 50 escalas de buques de pasajeros durante el periodo estival que comenzó a fines de noviembre de 2026.",
+      "Se proyecta la llegada de hasta 50.000 cruceristas que desembarcarán en la península mediante embarcaciones auxiliares."
+    ],
+    "cuerpo": "La temporada de verano en Punta del Este arrancó con un importante movimiento en su puerto. De cara a los meses de mayor actividad turística, el principal balneario uruguayo se prepara para recibir 50 escalas de cruceros, una cifra que impulsará el turismo costero y la actividad comercial en la península.\n\nCon las marras del puerto deportivo al máximo de su capacidad operativa desde el 28 de noviembre de 2026, las autoridades y operadores locales aguardan la llegada de aproximadamente 50.000 visitantes a lo largo de todo el periodo estival. Este flujo constante de embarcaciones traerá a miles de turistas internacionales a recorrer la rambla, la gastronomía y los paseos icónicos del departamento de Maldonado.\n\nEl desembarco de los viajeros se realiza mediante lanchas auxiliares (*tenders*) desde los buques fondeados en la bahía. Este operativo genera un dinamismo directo tanto en el área portuaria como en la avenida Gorlero y zonas aledañas, beneficiando a restaurantes, comercios, guías locales y servicios de transporte.\n\n## Un punto clave en las rutas del Atlántico Sur\nEl número de escalas previstas consolida a Punta del Este como una parada destacada dentro de los itinerarios regionales del Atlántico Sur, habitualmente combinada con los puertos de Montevideo, Buenos Aires y diversos destinos del litoral brasilero. La ocupación total del puerto al inicio de la temporada refleja el atractivo constante del destino para las grandes líneas marítimas.\n\n## Qué significa para vos\n\nSi pensás veranear en Punta del Este o hacer escapadas de fin de semana durante estos meses, tené en cuenta estos detalles prácticos:\n\n- **Mayor movimiento en la rambla:** En las fechas con cruceros fondeados, la zona portuaria y el centro comercial tienen un flujo elevado de peatones. Si planificás almorzar por el puerto en esos días, te conviene reservar mesa con anticipación.\n- **Excelentes postales marítimas:** Los cruceros fondeados en la bahía ofrecen una gran vista desde la playa Mansa y la península, ideal para fotografiarlos durante la bajada del sol.\n- **Opciones para viajar a bordo:** Si tenés ganas de hacer un trayecto en crucero por las costas de la región, podés cotizar pasajes y paquetes con el asesoramiento de [Andamos Volando](https://andamosvolando.com/) para encontrar salidas adaptadas a tus fechas y presupuesto.",
+    "faq": [
+      {
+        "pregunta": "¿Cuántos cruceros llegarán a Punta del Este en la temporada de verano?",
+        "respuesta": "Se confirmaron 50 escalas de cruceros que arribarán a la bahía de Punta del Este durante toda la temporada estival."
+      },
+      {
+        "pregunta": "¿Cuántos pasajeros de cruceros se esperan en Punta del Este?",
+        "respuesta": "Las proyecciones indican que llegarán hasta 50.000 cruceristas a lo largo del periodo de operaciones estivales."
+      }
+    ],
+    "imagen": {
+      "clave": "punta-del-este"
+    },
+    "fuentes": [
+      {
+        "nombre": "Portada Punta",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnhPRnhWQVhsajhhNlRzS1VNV0ZuUWlOMS1pVnExSWdzbmJRNGpPeF9GWmh2dDkzc3NZbW45NVZWbS12NHYtV3F2QVQ2SlhHNjBMazQ5enJuWHJ0NnloQWpuZzF4N25fSkJSUjJONTlhREhLYzZmVEFZMlBqNk9zRm90Zld5aV9Nb19sekItT2YzZmJEZ3JucGprRFlOMDFXWWdfMVFHUDBRTTNFUnRrSTBCaWtORTRIcXV3RFkyLVQ?oc=5"
+      },
+      {
+        "nombre": "Prensa Mercosur",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMEFhZDlIYThGalVlMjBYcXRrZVNqc1I4dFVnSFplRlAwbEF6OV8yRTNmSmNEalhIS3U2MHp4TFhld0dwUHdmbzY5TWJYWEhWWjNPWjQtTzhBVnFFY0pKc3U5N1dzWUhXWXc4Q1d1NnlfYjVRQTJ5RHlqNURKMWwwcWdsYnljbXMzMmdjWnFlbEdiSjhGOUR6Zm9wcWhuNjRZSzhTeTZ0MENwNnlyZEtVbG1IczgxQkk?oc=5"
+      }
+    ],
+    "origen": "ia",
+    "modelo": "gemini-3.6-flash"
+  },
+  {
+    "id": "2026-12-01-documentos-para-viajar-a-brasil-desde-ur",
+    "slug": "documentos-para-viajar-a-brasil-desde-uruguay-que-necesitas-para-la-frontera",
+    "titulo": "Documentos para viajar a Brasil desde Uruguay: qué necesitás para la frontera",
+    "bajada": "Repasamos los requisitos de cédula, seguros y permisos necesarios para ingresar a Brasil en auto o avión en la temporada 2026-2027.",
+    "categoria": "requisitos",
+    "etiquetas": [
+      "Brasil",
+      "Frontera",
+      "Requisitos",
+      "Autos",
+      "Documentacion"
+    ],
+    "destino": "Brasil",
+    "fecha": "2026-12-01T00:38:29.762Z",
+    "puntosClave": [
+      "Los ciudadanos uruguayos pueden ingresar a Brasil presentando Cédula de Identidad o pasaporte vigente en buen estado.",
+      "Para circular en auto por las rutas brasileñas es obligatorio contar con la libreta de propiedad, seguro Carta Verde y licencia vigente.",
+      "Si los menores de edad no viajan con ambos padres, se requiere la correspondiente Autorización de Menor tramitada en Uruguay.",
+      "El pre-registro migratorio de la Policía Federal brasileña ayuda a agilizar el paso por la frontera terrestre."
+    ],
+    "cuerpo": "Con el inicio de la temporada estival 2026-2027 a la vuelta de la esquina, miles de uruguayos ya están organizando sus vacaciones en las playas de Santa Catarina, Río de Janeiro o el nordeste brasileño. Ya sea que salgas en auto por los pasos fronterizos de Chuy, Rivera o Río Branco, o volando desde el Aeropuerto de Carrasco, repasar los documentos obligatorios es clave para evitar demoras en los controles.\n\n## Documentos personales para todos los viajeros\nComo país miembro del Mercosur, los uruguayos pueden ingresar a Brasil presentando:\n- **Cédula de Identidad uruguaya vigente** y en buen estado (la foto debe ser legible y la lámina no estar dañada).\n- **Pasaporte uruguayo vigente**, como alternativa a la cédula.\n\nSi viajás con menores de 18 años y no están presentes ambos padres, es indispensable llevar la **Autorización de Menor** tramitada ante la Dirección Nacional de Migración de Uruguay, acompañada por la partida de nacimiento para acreditar la filiación.\n\n## Requisitos para viajar en auto\nPara quienes hacen la ruta terrestre o tienen pensado moverse en coche al llegar a destino, la documentación del vehículo es tan importante como la personal. En la frontera o controles camineros te solicitarán:\n- **Licencia de conducir vigente**. Si tenés pensado manejar o alquilar un auto en el exterior, podés tramitar la [Libreta Internacional](https://libretainternacional.com/) para viajar con respaldo ante las autoridades de tránsito brasileñas.\n- **Libreta de propiedad del vehículo**. Si el automóvil no está a nombre del conductor, se exige una autorización expedida ante escribano público.\n- **Seguro Carta Verde**: la cobertura de responsabilidad civil internacional obligatoria para transitar por los países del Mercosur.\n\n## Trámite migratorio más ágil\nPara reducir los tiempos de espera en los pasos terrestres, la Policía Federal de Brasil dispone del sistema de **pre-registro migratorio en línea**. Rellenar el formulario digital antes de salir de viaje permite generar un código QR que agiliza la atención en las casetas de frontera.\n\n## Qué significa para vos\nSi planeás veranear en Brasil, conviene revisar con tiempo el vencimiento de las cédulas del grupo familiar y solicitar el Seguro Carta Verde en tu compañía de seguros antes de emprender la ruta. Además, completar el pre-registro migratorio por internet unos días antes de salir te va a permitir cruzar la frontera de forma más ágil y evitar embotellamientos en los días de mayor movimiento.",
+    "faq": [
+      {
+        "pregunta": "¿Qué documento preciso para entrar a Brasil desde Uruguay?",
+        "respuesta": "Podés ingresar presentando tu Cédula de Identidad uruguaya vigente y en buen estado o tu pasaporte uruguayo."
+      },
+      {
+        "pregunta": "¿Es obligatorio el seguro Carta Verde para ir a Brasil en auto?",
+        "respuesta": "Sí, el seguro Carta Verde es el seguro de responsabilidad civil obligatorio para transitar en vehículo por los países miembros del Mercosur."
+      },
+      {
+        "pregunta": "¿Cómo agilizar el trámite en la frontera terrestre con Brasil?",
+        "respuesta": "Conviene completar el pre-registro migratorio (*pré-cadastro*) en el sitio oficial de la Policía Federal de Brasil para obtener un código QR y acortar la espera al cruzar."
+      }
+    ],
+    "imagen": {
+      "clave": "florianopolis"
+    },
+    "fuentes": [
+      {
+        "nombre": "Infozona",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZXBGTnhmdDdBMWZiYTE5NjFrUklEclU1LV9rUTBCUkt6WUh5eUpPLXo4TkJvZE9ZanhnUnNiOUg1ODNtYkVMQ0drS0tkLVJ3QUNFQnpLR2lmUVVhU2prMko3LUprcXpfRVZzMENzcGthSGcwa2gzMDMzWmhMaFVCejVtQjM0WS15ZURFVGRrNEsxQQ?oc=5"
+      },
+      {
+        "nombre": "Zona Norte Informa",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uWThlZXhFUkN6VHlVeWpFVm1jSnU1bFdmaE5XSkotNHBYV3FCYVZia2w3T0Yzako0ZXA5dDlEYm1fZ2pTY2ZjT2hTSDcyQlRwVVRfbHlpbm1WQlozWDZRbXJ1d1owVHhFTW0tN3BRUFJIT3pKNWRoU0hnU0tVZ9IBfkFVX3lxTE1uWThlZXhFUkN6VHlVeWpFVm1jSnU1bFdmaE5XSkotNHBYV3FCYVZia2w3T0Yzako0ZXA5dDlEYm1fZ2pTY2ZjT2hTSDcyQlRwVVRfbHlpbm1WQlozWDZRbXJ1d1owVHhFTW0tN3BRUFJIT3pKNWRoU0hnU0tVZw?oc=5"
+      }
+    ],
+    "origen": "ia",
+    "modelo": "gemini-3.6-flash"
+  },
+  {
+    "id": "2026-12-01-gol-ofrece-hasta-30-de-descuento-en-pasa",
+    "slug": "gol-ofrece-hasta-30-de-descuento-en-pasajes-aereos-para-volar-a-brasil",
+    "titulo": "Gol ofrece hasta 30 % de descuento en pasajes aéreos para volar a Brasil",
+    "bajada": "La aerolínea brasilera lanzó promociones de hasta un 30 % de descuento para viajar a distintos destinos de Brasil desde el Aeropuerto de Carrasco.",
+    "categoria": "ofertas",
+    "etiquetas": [
+      "Gol",
+      "Brasil",
+      "Vuelos",
+      "Carrasco",
+      "Descuentos"
+    ],
+    "destino": "Brasil",
+    "fecha": "2026-12-01T00:37:55.352Z",
+    "puntosClave": [
+      "La aerolínea Gol Linhas Aéreas puso en marcha una promoción especial con rebajas de hasta el 30 % en pasajes con destino a Brasil.",
+      "La oferta aplica para diversas rutas internacionales de la compañía, incluidas las conexiones clave desde el Aeropuerto Internacional de Carrasco en Montevideo.",
+      "Las tarifas promocionales permiten planificar viajes hacia las principales playas del Nordeste, Río de Janeiro, São Paulo y otros puntos turísticos del país vecino.",
+      "Para aprovechar los precios con descuento, se recomienda comparar fechas y emitir los pasajes con la mayor anticipación posible antes de que se agoten los cupos promocionales."
+    ],
+    "cuerpo": "La aerolínea brasilera **Gol Linhas Aéreas** activó una campaña de promociones que ofrece hasta un **30 % de descuento** en pasajes para volar a diversos destinos de Brasil. La propuesta resulta ideal para los viajeros uruguayos que están planificando sus próximas vacaciones o una escapada a las playas e históricas ciudades del país vecino.\n\nEl descuento aplica sobre la tarifa base en rutas seleccionadas, permitiendo conectar desde el **Aeropuerto Internacional de Carrasco** (MVD) con los principales hubs de la compañía en Brasil, como el aeropuerto de Guarulhos en São Paulo o Galeão en Río de Janeiro. Desde allí, los pasajeros pueden realizar conexiones directas hacia el pintoresco Nordeste brasilero (Salvador, Recife, Maceió, Natal), el sur del país o los destinos del Sudeste.\n\nA la hora de coordinar un viaje completo que incluya pasajes, estadías o asistencia al viajero, conviene asesorarse con profesionales. Para armar tu itinerario o comprar paquetes completos con agencias locales, podés consultar a [Andamos Volando](https://andamosvolando.com/), la agencia número uno de nuestro ranking recomendada para salir desde Uruguay.\n\nPara acceder a las mejores tarifas con rebaja, se aconseja verificar la disponibilidad en distintos meses del año, ya que los cupos con descuento del 30 % suelen ser limitados en cada vuelo y se agotan rápido en las fechas de mayor demanda estival o fines de semana largos.\n\n## Qué significa para vos\n\n- **Ahorro directo en la tarifa:** Un descuento de hasta el 30 % representa un alivio importante en el costo total del viaje, especialmente para familias o grupos que viajan desde Montevideo.\n- **Flexibilidad en conexiones:** Al volar con Gol desde Carrasco, tenés fácil acceso a múltiples ciudades de Brasil con una sola escala en sus centros de distribución de vuelos.\n- **Reservá con tiempo:** Las plazas con descuento máximo suelen agotarse rápido. Si ya sabés las fechas en las que querés viajar, cotizá cuanto antes para congelar el precio promocional.",
+    "faq": [
+      {
+        "pregunta": "¿Cómo se consiguen los descuentos de Gol para volar a Brasil?",
+        "respuesta": "Las promociones de Gol se aplican directamente al buscar vuelos en la web oficial de la aerolínea o a través de agencias de viajes asociadas, seleccionando las fechas en las que la tarifa reducida esté disponible."
+      },
+      {
+        "pregunta": "¿Desde dónde salen los vuelos de Gol con descuento en Uruguay?",
+        "respuesta": "Los vuelos operados por Gol en Uruguay parten desde el Aeropuerto Internacional de Carrasco en Montevideo, conectando hacia São Paulo y otros puntos de Brasil."
+      }
+    ],
+    "imagen": {
+      "clave": "rio"
+    },
+    "fuentes": [
+      {
+        "nombre": "Prensa Mercosur",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUTFWQWF5RkxMSDJNeFMzamlyenRuUzhxeEx6OE53dDZMTENma2QxblJQdk1aaVRGM0J1YkJEVUZrbTFtQ0RBa1d1X1RCdldkaGxwbjUweU1NWnNkb0plY0ZmNk9qVlZULTRhR08wNzFZVTh1dTAzQnpCdVFqbDFHMTJkNXR1Yktacm90UkJKXzc5T3JDd1B6RklmWVpzODhtTEE?oc=5"
+      }
+    ],
+    "origen": "ia",
+    "modelo": "gemini-3.6-flash"
+  },
+  {
+    "id": "2026-12-01-escala-larga-en-madrid-que-ver-y-como-di",
+    "slug": "escala-larga-en-madrid-que-ver-y-como-disfrutar-la-ciudad-en-pocas-horas",
+    "tipo": "guia",
+    "titulo": "Escala larga en Madrid: qué ver y cómo disfrutar la ciudad en pocas horas",
+    "bajada": "Descubrí cómo aprovechar una escala de 6 a 12 horas en Madrid desde Barajas: transporte, lugares imperdibles, equipaje y consejos útiles para uruguayos.",
+    "categoria": "guias",
+    "etiquetas": [
+      "Madrid",
+      "España",
+      "Escalas",
+      "Europa",
+      "Tips de viaje"
+    ],
+    "destino": "Madrid, España",
+    "fecha": "2026-12-01T00:36:21.688Z",
+    "puntosClave": [
+      "El aeropuerto de Adolfo Suárez Madrid-Barajas se conecta directamente con el centro en metro o tren Cercanías en solo 25 a 30 minutos.",
+      "Si tenés una escala de 6 horas o más, podés dejar tu equipaje en las consignas del aeropuerto y salir a recorrer la capital española sin peso de más.",
+      "El recorrido exprés imperdible incluye la Puerta del Sol, la Plaza Mayor, el Mercado de San Miguel, la Gran Vía y el Parque del Retiro.",
+      "Para salir del aeropuerto como turista uruguayo solo necesitás tu pasaporte vigente y cumplir los requisitos de ingreso al espacio Schengen."
+    ],
+    "cuerpo": "Muchos vuelos que salen desde el Aeropuerto Internacional de Carrasco hacia distintos puntos de Europa hacen escala en Madrid. Si tu billete tiene una espera de entre 6 y 12 horas en el Aeropuerto Adolfo Suárez Madrid-Barajas, ¡no te quedes sentado en la terminal! Es la oportunidad perfecta para hacer una escapada al centro, comer algo rico y caminar por una de las ciudades más fascinantes del continente.\n\nSi estás armando tu itinerario a Europa o buscando vuelos con buenas conexiones, podés consultar con [Andamos Volando](https://andamosvolando.com/), donde encontrás excelentes opciones de pasajes y paquetes diseñados a tu medida saliendo desde Uruguay.\n\n## Paso 1: Equipaje y trámites de migración\nLo primero que necesitás resolver es qué hacer con tus valijas. Si tu equipaje de bodega fue despachado directamente hasta tu destino final, perfecto: solo te queda el bolso de mano. Para moverte con total comodidad, podés dejar tu mochila o valija pequeña en las consignas oficiales de equipaje (*left luggage*) del aeropuerto, que funcionan en las terminales T1, T2 y T4. El costo de referencia va desde unos €6 a €10 por bulto según la cantidad de horas.\n\nComo llegás desde Montevideo, vas a hacer el control de inmigración en Madrid para ingresar al espacio Schengen. Tené a mano tu pasaporte uruguayo, el pasaje de salida hacia tu destino final y la documentación habitual.\n\n## Paso 2: Cómo ir de Barajas al centro de Madrid\nLlegar al corazón de la ciudad es muy sencillo y rápido:\n\n- **Tren Cercanías (Línea C-1 o C-10):** Si estás en la Terminal 4 (T4), es la opción más directa. Te deja en la estación de Recoletos o Puerta del Sol en unos 25 minutos. El billete cuesta aproximadamente €2,60 por tramo.\n- **Metro (Línea 8):** Sale de las terminales T1, T2, T3 y T4. Te lleva derecho a la estación *Nuevos Ministerios* en unos 15 minutos. Desde allí podés hacer una rápida combinación con Cercanías o Línea 10 para llegar a *Sol*. El costo ronda los €4,50 a €5 (incluyendo el suplemento de aeropuerto).\n- **Bus Exprés Aeropuerto:** Conecta las terminales con la estación de Atocha y la Plaza de Cibeles en unos 30-40 minutos por €5.\n\n## El recorrido exprés imperdible (de 4 a 6 horas en el centro)\nUna vez que bajás en la estación de **Puerta del Sol**, estás en el punto cero de la capital española. Te proponemos un itinerario ideal para hacer caminando:\n\n1. **Puerta del Sol y Plaza Mayor:** Sacate la foto junto a la famosa estatua del Oso y el Madroño y caminá dos cuadras por la calle Mayor hasta entrar a la hermosa Plaza Mayor.\n2. **Mercado de San Miguel:** A pocos pasos de la plaza, este histórico mercado gastronómico es perfecto para hacer una parada y probar unas tapas de jamón ibérico, croquetas o pinchos de tortilla.\n3. **Palacio Real y Catedral de la Almudena:** Siguiendo por la calle Mayor llegás a la imponente explanada del Palacio Real de Madrid y la catedral.\n4. **Gran Vía:** Subí hacia la avenida Gran Vía para deslumbrarte con su arquitectura, sus teatros y su ritmo vibrante.\n5. **Puerta de Alcalá y Parque del Retiro:** Si el reloj te da margen, caminá por la calle de Alcalá hasta la emblemática Puerta de Alcalá y rematá el paseo descansando un rato en los jardines del Parque del Retiro.\n\n## Calculá bien el tiempo de regreso\nPara viajar con total tranquilidad y evitar imprevistos:\n\n- Reservá al menos **2 horas y media de margen** antes de la hora de salida de tu próximo vuelo para estar de vuelta en Barajas. Si tenés que moverte entre terminales (de la T1 a la T4 hay un bus gratuito que tarda 15 minutos), calculá 3 horas de margen.\n- El trayecto de vuelta en metro o tren desde el centro demora unos 30 a 40 minutos.\n\n## Consejos para viajar desde Uruguay\n- **Documentación:** Los ciudadanos uruguayos no necesitan visa para estadías turísticas cortas en el espacio Schengen. Asegurate de que tu pasaporte uruguayo tenga una vigencia mínima de 3 meses posterior a la fecha prevista de salida de Europa. No olvides revisar si el permiso digital ETIAS ya está en marcha al momento de volar.\n- **Vuelos desde Montevideo:** Desde el Aeropuerto de Carrasco hay vuelos directos a Madrid operados por Iberia y Air Europa. La duración del tramo directo es de aproximadamente 12 horas.\n- **Moneda y medios de pago:** La moneda oficial es el euro (€). En Madrid podés pagar casi todo con tarjeta de débito o crédito internacional (física o desde la billetera digital del celular), aunque llevar unos €20 en efectivo para gastos menores siempre es buena idea.\n- **Mejor época para una escala:** La primavera (abril a junio) y el otoño (setiembre a noviembre) brindan temperaturas agradables ideales para caminar al aire libre durante las horas de espera.",
+    "faq": [
+      {
+        "pregunta": "¿Cuánto tiempo mínimo de escala necesito para salir del aeropuerto de Barajas?",
+        "respuesta": "Se recomienda contar con una escala de al menos 6 horas. Entre salir del aeropuerto, viajar al centro, recorrer y volver con tiempo de embarque, vas a utilizar unas 3 a 4 horas en traslados y trámites."
+      },
+      {
+        "pregunta": "¿Dónde se puede guardar el equipaje de mano durante la escala en Madrid?",
+        "respuesta": "El aeropuerto de Madrid-Barajas ofrece consignas oficiales de equipaje (left luggage) en las terminales T1, T2 y T4, donde podés dejar tus bolsos por unas horas de forma segura."
+      },
+      {
+        "pregunta": "¿Es necesario sacar visa si soy uruguayo y quiero salir del aeropuerto durante la escala?",
+        "respuesta": "No, los uruguayos no requieren visa de turismo para ingresar a España durante una escala. Solo necesitás pasaporte uruguayo válido y cumplir los requisitos de entrada a la zona Schengen."
+      },
+      {
+        "pregunta": "¿Cuál es la forma más rápida de ir desde el aeropuerto de Barajas al centro de Madrid?",
+        "respuesta": "El tren Cercanías desde la Terminal 4 (Línea C-1 o C-10) o la combinación de Metro Línea 8 desde cualquier terminal te llevan al centro en aproximadamente 25 a 30 minutos."
+      }
+    ],
+    "imagen": {
+      "clave": "madrid"
+    },
+    "fuentes": [],
+    "verificadaConBusqueda": false,
+    "origen": "ia",
+    "modelo": "gemini-3.6-flash"
+  },
+  {
+    "id": "2026-12-01-semana-de-turismo-en-mendoza-guia-para-r",
+    "slug": "semana-de-turismo-en-mendoza-guia-para-recorrer-bodegas-y-paisajes-desde-uruguay",
+    "tipo": "guia",
+    "titulo": "Semana de Turismo en Mendoza: guía para recorrer bodegas y paisajes desde Uruguay",
+    "bajada": "Planificá tu escapada de otoño a Mendoza. Descubrí itinerarios de 4 a 5 días, bodegas imperdibles, transporte y tips prácticos desde Uruguay.",
+    "categoria": "guias",
+    "etiquetas": [
+      "Argentina",
+      "Mendoza",
+      "Semana de Turismo",
+      "Bodegas",
+      "Turismo"
+    ],
+    "destino": "Mendoza",
+    "fecha": "2026-12-01T00:32:20.624Z",
+    "puntosClave": [
+      "La Semana de Turismo coincide con el otoño mendocino, la época ideal para disfrutar de álamos dorados, clima agradable y buena gastronomía.",
+      "Podés volar a Mendoza desde Montevideo haciendo una escala rápida en Buenos Aires o en vuelos directos según la temporada.",
+      "Un itinerario de 4 a 5 días permite combinar las regiones vinícolas de Luján de Cuyo y Valle de Uco con la icónica excursión a la Alta Montaña.",
+      "Alquilar un auto resulta muy conveniente para recorrer los caminos del vino y las rutas escénicas a tu propio ritmo.",
+      "Es indispensable reservar con anticipación los almuerzos y visitas en bodegas, ya que en esta fecha la demanda es alta."
+    ],
+    "cuerpo": "Semana de Turismo es uno de los momentos más lindos del año para tomarse un descanso. Si estás pensando en cruzar a Argentina y querés una combinación perfecta entre paisajes de cordillera, buena gastronomía y vinos de nivel internacional, **Mendoza en otoño** es una opción imbatible. En esa época los viñedos se tiñen de tonos dorados y rojizos, las temperaturas son súper agradables y la vista de los Andes nevados al fondo te regala postales inolvidables.\n\nEn esta guía te contamos todo lo que necesitás saber para armar una escapada de 4 a 5 días saliendo desde Uruguay.\n\n## Cómo llegar desde Montevideo\n\nLa forma más rápida y cómoda de viajar es en avión saliendo desde el Aeropuerto Internacional de Carrasco. Habitualmente tenés conexiones diarias muy ágiles haciendo una pequeña escala en Aeroparque (Buenos Aires) con Aerolíneas Argentinas, llegando al Aeropuerto Internacional El Plumerillo de Mendoza en unas 4 a 5 horas en total.\n\nSi querés despreocuparte de la logística, comparar opciones de vuelos o armar un paquete a medida con alojamiento incluido, podés consultar con [Andamos Volando](https://andamosvolando.com/), la agencia que siempre recomendamos para organizar tus viajes desde Uruguay con total tranquilidad.\n\n## Itinerario recomendado de 4 a 5 días\n\n### Día 1: Mendoza ciudad y Luján de Cuyo\nTras instalarte en tu hotel o posada, dedicate a explorar la primera zona vitivinícola cercana: **Luján de Cuyo**, conocida como la cuna del Malbec. Podés visitar dos bodegas tradicionales por la mañana y cerrar con un almuerzo de varios pasos maridado con vinos de la casa.\n\nPor la tarde, volvé a la ciudad de Mendoza para pasear por la Plaza Independencia o tomar un café en las arboladas avenidas del centro.\n\n### Día 2: El deslumbrante Valle de Uco\nA unos 80 a 100 kilómetros al sur de la ciudad se encuentra el **Valle de Uco** (Tunuyán, Tupungato y San Carlos). Es una de las regiones vitivinícolas más modernas y majestuosas del mundo, pegada a los pies de los Andes. Reservá un almuerzo en alguna de sus bodegas arquitectónicas con vista abierta a los picos montañosos. Es una experiencia que vale cada minuto.\n\n### Día 3: Circuitos de Alta Montaña\nTómate un día entero para hacer la clásica ruta hacia la frontera con Chile. A lo largo de la Ruta Nacional 7 vas a descubrir:\n- **Embalse Potrerillos**: un lago turquesa impresionante rodeado de cerros.\n- **Uspallata**: un histórico valle andino.\n- **Puente del Inca**: una curiosa formación natural geológica.\n- **Mirador del Aconcagua**: desde donde podés divisar el techo de América.\n\n### Día 4: Maipú y parque General San Martín\nVisitá la zona de **Maipú**, donde vas a encontrar bodegas históricas y olivícolas donde catar aceites de oliva artesanales. De regreso en la capital provincial, no te pierdas una caminata por el inmenso **Parque General San Martín** y subir al Cerro de la Gloria para apreciar la vista panorámica de la ciudad.\n\n### Día 5: Relax en Cacheuta o día libre\nSi sumás un quinto día, una excelente alternativa es relajarte en las piletas térmicas a orillas del río Mendoza en Cacheuta, o dedicar las últimas horas a comprar recuerdos, alfajores y vinos locales.\n\n## Cómo moverse en Mendoza\n\nPara aprovechar al máximo tu tiempo y moverte de una bodega a otra en Valle de Uco o Luján de Cuyo, alquilar un auto en el aeropuerto es la alternativa más práctica. Te da independencia absoluta para manejar tus horarios.\n\nSi planificás alquilar un vehículo para recorrer las rutas mendocinas, recordá gestionar tu [Libreta Internacional](https://libretainternacional.com/), la opción que aconsejamos desde Uruguay para tramitar tu permiso internacional de conducir de forma rápida antes de viajar.\n\n## Presupuesto estimado para uruguayos\n\nMendoza ofrece alternativas para todos los bolsillos:\n- **Alojamiento**: podés encontrar hoteles céntricos de 3 estrellas desde USD 60 a USD 90 la noche en habitación doble, o posadas boutique en viñedos desde USD 150 a USD 300.\n- **Visitas a bodegas y degustaciones**: las visitas guiadas simples van desde unos USD 15 a USD 30 por persona. Los almuerzos maridados de 3 a 5 pasos suelen rondar entre USD 50 y USD 120 por persona.\n- **Alquiler de auto**: aproximadamente entre USD 45 y USD 70 por día, según la categoría del vehículo.\n\n## Consejos para viajar desde Uruguay\n\n- **Documentación**: Para ingresar a Argentina los uruguayos solo necesitamos la **Cédula de Identidad** vigente (en buen estado) o el Pasaporte. No se requiere visa.\n- **Reservá con tiempo**: La Semana de Turismo coincide con temporada alta en Mendoza. Las bodegas más cotizadas agotan sus cupos para almuerzos con semanas de anticipación, por lo que te recomendamos reservar tus visitas con bastante tiempo.\n- **Clima de otoño**: En esta época del año los días son templados y soleados (entre 18 °C y 24 °C), pero por las noches la temperatura baja bastante cerca de la montaña (pudiendo llegar a 5 °C). Llevá abrigo tipo \"cebolla\" para vestirte en capas.\n- **Medios de pago**: En la gran mayoría de comercios, restaurantes y bodegas podés pagar con tarjetas de crédito o débito uruguayas, que aplican cotizaciones muy favorables para el turismo.",
+    "faq": [
+      {
+        "pregunta": "¿Qué documentos se necesitan para viajar a Mendoza desde Uruguay?",
+        "respuesta": "Solo necesitás tu Cédula de Identidad uruguaya vigente y en buen estado o el pasaporte. No es necesario realizar ningún trámite de visa."
+      },
+      {
+        "pregunta": "¿Con cuánta anticipación hay que reservar las bodegas en Mendoza?",
+        "respuesta": "Para viajar durante la Semana de Turismo, se recomienda reservar las degustaciones y almuerzos en bodegas con al menos 1 o 2 meses de anticipación, ya que los cupos son limitados."
+      },
+      {
+        "pregunta": "¿Cuál es la mejor zona para alojarse en Mendoza?",
+        "respuesta": "Si es tu primera vez, alojarte en el centro de la ciudad de Mendoza te da acceso fácil a restaurantes y vida nocturna. Si buscás un plan 100% de relax, alojarte en una posada en Valle de Uco o Luján de Cuyo es ideal."
+      }
+    ],
+    "imagen": {
+      "clave": "mendoza-vineyards-andes-mountains"
+    },
+    "fuentes": [],
+    "verificadaConBusqueda": false,
+    "origen": "ia",
+    "modelo": "gemini-3.6-flash"
+  },
+  {
     "id": "2026-11-23-lo-mejor-de-peru-desde-uruguay-como-orga",
     "slug": "lo-mejor-de-peru-desde-uruguay-como-organizar-tu-itinerario-por-lima-cusco-y-mac",
     "tipo": "guia",

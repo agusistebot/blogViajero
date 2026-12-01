@@ -227,6 +227,18 @@
         "Perú"
       ],
       "auto": true
+    },
+    {
+      "clave": "mendoza-vineyards-andes-mountains",
+      "descripcion": "mendoza vineyards andes mountains",
+      "alt": "Vineyard near Los Árboles in Uco Valley, Mendoza, Argentina, in front of the Andes Mountains.",
+      "archivo": "Vineyard in Mendoza, Argentina.jpg",
+      "autor": "David",
+      "licencia": "CC BY 2.0",
+      "temas": [
+        "Mendoza"
+      ],
+      "auto": true
     }
   ],
   "porCategoria": {
